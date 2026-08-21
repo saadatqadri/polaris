@@ -24,3 +24,6 @@ apple/Generated/
 apple/Polaris/Fonts/
 apple/build/
 apple/build-device/
+
+# macOS interim opener wrapper (build with macos/build-wrapper.sh)
+macos/Polaris.app/
